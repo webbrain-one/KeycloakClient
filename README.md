@@ -1,4 +1,5 @@
 
+
 .NET KeycloakClient Admin client
 
 | Build server    | Platform | Build status                                                     |
@@ -32,7 +33,7 @@ services.AddKeycloakAdminClient(options =>
     options.Address  = new Uri("http://localhost:8080/auth/");
     options.Realm    = "master";
     options.Username = "username";
-    options.Password = "pasword";
+    options.Password = "password";
     options.ClientId = "admin-cli";
 });
 
